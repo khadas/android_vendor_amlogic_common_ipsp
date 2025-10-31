@@ -18,7 +18,7 @@ LOCAL_MODULE_PATH := $(TARGET_OUT_VENDOR)/lib/teetz
 include $(BUILD_PREBUILT)
 
 include $(CLEAR_VARS)
-LOCAL_MODULE := tee_ddp_ta
+LOCAL_MODULE := tee_ipsp_ta
 LOCAL_LICENSE_KINDS := SPDX-license-identifier-Apache-2.0 legacy_by_exception_only legacy_proprietary
 LOCAL_LICENSE_CONDITIONS := by_exception_only notice restricted proprietary by_exception_only
 LOCAL_MODULE_TAGS := optional
